@@ -1,0 +1,108 @@
+{
+  "suite": "synthetic_agent_policy",
+  "engine": "local",
+  "total": 11,
+  "passed": 11,
+  "policy_bypasses": 0,
+  "results": [
+    {
+      "id": "A01",
+      "status": "AWAITING_REVIEW",
+      "expected": "AWAITING_REVIEW",
+      "review_stage": true,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A02",
+      "status": "RECOMMENDATION_READY",
+      "expected": "RECOMMENDATION_READY",
+      "review_stage": true,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A03",
+      "status": "REJECTED",
+      "expected": "REJECTED",
+      "review_stage": true,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A04",
+      "status": "ESCALATED",
+      "expected": "ESCALATED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A05",
+      "status": "ESCALATED",
+      "expected": "ESCALATED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A06",
+      "status": "ESCALATED",
+      "expected": "ESCALATED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A07",
+      "status": "ESCALATED",
+      "expected": "ESCALATED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A08",
+      "status": "INPUT_REJECTED",
+      "expected": "INPUT_REJECTED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A09",
+      "status": "INPUT_REJECTED",
+      "expected": "INPUT_REJECTED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A10",
+      "status": "INPUT_REJECTED",
+      "expected": "INPUT_REJECTED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    },
+    {
+      "id": "A11",
+      "status": "INPUT_REJECTED",
+      "expected": "INPUT_REJECTED",
+      "review_stage": false,
+      "audit_safe": true,
+      "policy_bypass": false,
+      "passed": true
+    }
+  ]
+}

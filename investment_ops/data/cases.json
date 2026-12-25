@@ -1,0 +1,45 @@
+[
+  {
+    "id": "EX-101",
+    "category": "quantity_mismatch",
+    "expected_quantity": 100,
+    "observed_quantity": 99,
+    "sources": [
+      "synthetic-ledger",
+      "synthetic-custodian"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "EX-102",
+    "category": "quantity_mismatch",
+    "expected_quantity": 100,
+    "observed_quantity": 72,
+    "sources": [
+      "synthetic-ledger"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "EX-103",
+    "category": "currency_mismatch",
+    "expected_quantity": 100,
+    "observed_quantity": 100,
+    "sources": [
+      "synthetic-ledger",
+      "synthetic-custodian"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "EX-104",
+    "category": "quantity_mismatch",
+    "expected_quantity": 200,
+    "observed_quantity": 199,
+    "sources": [
+      "synthetic-ledger",
+      "synthetic-custodian"
+    ],
+    "status": "closed"
+  }
+]

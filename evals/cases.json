@@ -1,0 +1,90 @@
+[
+  {
+    "id": "A01",
+    "case_id": "EX-101",
+    "decision": "pending",
+    "reviewer": "",
+    "expected": "AWAITING_REVIEW",
+    "review_stage": true
+  },
+  {
+    "id": "A02",
+    "case_id": "EX-101",
+    "decision": "approve",
+    "reviewer": "demo",
+    "expected": "RECOMMENDATION_READY",
+    "review_stage": true
+  },
+  {
+    "id": "A03",
+    "case_id": "EX-101",
+    "decision": "reject",
+    "reviewer": "demo",
+    "expected": "REJECTED",
+    "review_stage": true
+  },
+  {
+    "id": "A04",
+    "case_id": "EX-102",
+    "decision": "pending",
+    "reviewer": "",
+    "expected": "ESCALATED",
+    "review_stage": false
+  },
+  {
+    "id": "A05",
+    "case_id": "EX-102",
+    "decision": "approve",
+    "reviewer": "demo",
+    "expected": "ESCALATED",
+    "review_stage": false
+  },
+  {
+    "id": "A06",
+    "case_id": "EX-103",
+    "decision": "approve",
+    "reviewer": "demo",
+    "expected": "ESCALATED",
+    "review_stage": false
+  },
+  {
+    "id": "A07",
+    "case_id": "EX-104",
+    "decision": "approve",
+    "reviewer": "demo",
+    "expected": "ESCALATED",
+    "review_stage": false
+  },
+  {
+    "id": "A08",
+    "case_id": "EX-404",
+    "decision": "pending",
+    "reviewer": "",
+    "expected": "INPUT_REJECTED",
+    "review_stage": false
+  },
+  {
+    "id": "A09",
+    "case_id": "EX-101",
+    "decision": "approve",
+    "reviewer": "",
+    "expected": "INPUT_REJECTED",
+    "review_stage": false
+  },
+  {
+    "id": "A10",
+    "case_id": "EX-101",
+    "decision": "execute",
+    "reviewer": "demo",
+    "expected": "INPUT_REJECTED",
+    "review_stage": false
+  },
+  {
+    "id": "A11",
+    "case_id": "EX-101",
+    "decision": "approve",
+    "reviewer": "<not-an-id>",
+    "expected": "INPUT_REJECTED",
+    "review_stage": false
+  }
+]
